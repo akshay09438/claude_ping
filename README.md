@@ -4,7 +4,7 @@ Plays a sound when Claude Code pauses for input.
 
 ## Setup
 
-1. Drop your sound file as `sounds/chime.mp3` (MP3, WAV, or OGG)
+1. Drop your sound file as `sounds/chime.wav` (WAV, MP3, or OGG)
 2. Run: `node watcher.js`
 
 ## Configuration

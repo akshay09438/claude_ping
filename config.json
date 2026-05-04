@@ -8,6 +8,6 @@
     "⚠"
   ],
   "pollIntervalMs": 1000,
-  "soundFile": "./sounds/chime.mp3",
+  "soundFile": "./sounds/chime.wav",
   "debounceMs": 2000
 }
