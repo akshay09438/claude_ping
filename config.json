@@ -1,0 +1,13 @@
+{
+  "patterns": [
+    "Continue?",
+    "Awaiting Input",
+    "Press Enter",
+    "[yes/no]",
+    "y/N",
+    "⚠"
+  ],
+  "pollIntervalMs": 1000,
+  "soundFile": "./sounds/chime.mp3",
+  "debounceMs": 2000
+}
